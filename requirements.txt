@@ -1,0 +1,6 @@
+anthropic>=0.40.0
+streamlit>=1.35.0
+pdfplumber>=0.10.3
+numpy>=1.23.0
+scikit-learn>=1.0.0
+python-dotenv>=1.0.0
